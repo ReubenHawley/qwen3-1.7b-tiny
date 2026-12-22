@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+models/
+outputs/
+*.safetensors
+*.log
+c4_wiki*/

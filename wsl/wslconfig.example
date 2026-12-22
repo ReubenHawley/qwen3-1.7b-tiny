@@ -1,0 +1,20 @@
+# WSL2 global configuration — place at C:\Users\<you>\.wslconfig
+# Tuned for a 32 GB / 16-thread host. Apply with: wsl --shutdown
+
+[wsl2]
+# Raised to 28 GB for LittleBit 1.0 bpw QAT (was 24 GB), leaving ~4 GB for Windows
+memory=28GB
+
+networkingMode=mirrored
+
+# Raised to 24 GB for LittleBit 1.0 bpw QAT (was 8 GB)
+swap=24GB
+
+# Uncomment to cap CPU use (default: all 16 logical processors)
+# processors=12
+
+[experimental]
+# Hand unused memory back to Windows gradually when the VM is idle,
+# so the 24 GB ceiling doesn't stay claimed
+autoMemoryReclaim=gradual
+

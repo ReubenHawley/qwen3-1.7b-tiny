@@ -1,0 +1,21 @@
+[project]
+name = "littlebit-test"
+version = "0.1.0"
+description = "Baseline and 4-bit NF4 evals for Qwen3-1.7B-Base"
+readme = "README.md"
+authors = [
+    { name = "ReubenHawley" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "bitsandbytes>=0.51.0",
+    "lm-eval[hf]>=0.4.13",
+    "torch>=2.16.0",
+]
+
+[project.scripts]
+littlebit-test = "littlebit_test:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"

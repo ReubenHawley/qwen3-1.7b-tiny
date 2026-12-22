@@ -1,0 +1,41 @@
+{
+  "perplexity": {
+    "wikitext2": 3141.0964,
+    "c4": 1964.6603
+  },
+  "zeroshot": {
+    "arc_challenge": {
+      "alias": "arc_challenge",
+      "acc,none": 0.2098976109215017,
+      "acc_stderr,none": 0.01190054874804738,
+      "acc_norm,none": 0.25853242320819114,
+      "acc_norm_stderr,none": 0.012794553754288777
+    },
+    "arc_easy": {
+      "alias": "arc_easy",
+      "acc,none": 0.2617845117845118,
+      "acc_stderr,none": 0.009020523527210056,
+      "acc_norm,none": 0.2588383838383838,
+      "acc_norm_stderr,none": 0.008987501845757919
+    },
+    "hellaswag": {
+      "alias": "hellaswag",
+      "acc,none": 0.25891256721768574,
+      "acc_stderr,none": 0.004371422731216216,
+      "acc_norm,none": 0.2577175861382195,
+      "acc_norm_stderr,none": 0.004364838000336011
+    },
+    "piqa": {
+      "alias": "piqa",
+      "acc,none": 0.5250272034820457,
+      "acc_stderr,none": 0.011651200967623562,
+      "acc_norm,none": 0.5087051142546246,
+      "acc_norm_stderr,none": 0.011664055982032772
+    },
+    "winogrande": {
+      "alias": "winogrande",
+      "acc,none": 0.48539857932123126,
+      "acc_stderr,none": 0.014046492383275955
+    }
+  }
+}
